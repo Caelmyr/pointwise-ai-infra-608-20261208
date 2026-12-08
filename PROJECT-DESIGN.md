@@ -1,0 +1,1 @@
+The public input reader validates the model and proposal contracts. Admission establishes which expert computations may contribute. The native library computes affine expert coordinates. Collection produces normalized rational rows for the next model layer. The CLI supports independent consecutive batches and reproducible end-to-end in-memory measurement.

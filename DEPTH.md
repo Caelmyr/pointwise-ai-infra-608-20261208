@@ -1,0 +1,2 @@
+# Runtime responsibilities
+Admission owns source-order capacity consumption. Expert execution owns actual signed model computation and exact arithmetic. Collection owns normalization by the surviving proposals and bypass rows, including rows whose two proposals were both rejected. Their state is batch-local. The replay API returns independent storage so a consumer may retain old results during subsequent batches. Benchmark fingerprints cover every coordinate, not just routing counters.
